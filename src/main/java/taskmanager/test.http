@@ -1,0 +1,55 @@
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "title": "Сделать лабораторную",
+  "completed": false
+}
+
+###
+
+PUT http://localhost:8080/tasks/1
+Content-Type: application/json
+
+{
+"title": "Сделать лабораторную по Java",
+"completed": true
+}
+###
+
+DELETE http://localhost:8080/tasks/1
+###
+
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "name": "Shuri",
+  "email": "shuri@example.com"
+}
+###
+
+POST http://localhost:8080/tasks/user/1
+Content-Type: application/json
+
+{
+  "title": "Задача для пользователя",
+  "completed": false
+}
+###
+
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "Учёба"
+}
+###
+
+POST http://localhost:8080/tasks/category/1
+Content-Type: application/json
+
+{
+  "title": "Сделать домашку",
+  "completed": false
+}
